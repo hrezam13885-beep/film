@@ -1,0 +1,34 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-color: #151515;
+}
+@font-face {
+  font-family: font;
+  src: url(../fonts/FilimoDemoVariable-Thin.eot);
+  src: url(../fonts/FilimoDemoVariable-Thin.ttf);
+  src: url(../fonts/FilimoDemoVariable-Thin.woff);
+  src: url(../fonts/FilimoDemoVariable-Thin.woff2);
+
+}
+.pocoo{
+  display: none;
+}
+.mySwiper7{
+  display: none;
+}
+.mySwiper8{
+  display: none;
+}
+.mySwiper9{
+  display: none;
+}
+.gif1{
+  display: none;
+}
+.paeen{
+  display: none;
+
+}

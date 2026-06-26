@@ -1,0 +1,4 @@
+@import "./setting.css" only screen and (max-width: 1440px);
+@import "./slider.css" only screen and (max-width: 1440px);
+@import "./menu.css" only screen and (max-width: 1440px);
+@import "./footer.css" only screen and (max-width: 1440px);

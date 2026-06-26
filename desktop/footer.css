@@ -1,0 +1,108 @@
+footer {
+  position: fixed;
+  bottom: 0px;
+  height: 40px;
+  z-index: 99999;
+  background-color: #151515;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  .foot1 {
+    > nav {
+      width: 150px;
+      > ul {
+        > li {
+          cursor: pointer;
+          font-weight: 900;
+          font-size: 11px;
+          cursor: pointer;
+          font-family: font;
+          color: white;
+          list-style: none;
+          margin-left: 20px;
+          transition: 500ms;
+          &:hover {
+            .ull1 {
+              display: grid;
+            }
+          }
+          .ull1 {
+            position: absolute;
+            margin-left: 10px;
+            display: grid;
+            grid-template-columns: repeat(1, 1fr);
+            top: 2700px;
+            width: 100px;
+            height: 200px;
+            background-color: aqua;
+            z-index: 9999999;
+            display: none;
+
+            a {
+              all: unset;
+
+              margin: auto;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+.foot {
+  > nav {
+    margin-right: 40px;
+    > ul {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      gap: 30px;
+      li {
+        cursor: pointer;
+        font-weight: 900;
+        font-size: 11px;
+        font-family: font;
+        color: white;
+        list-style: none;
+      }
+    }
+    .ull {
+      border-radius: 5px;
+      position: absolute;
+      cursor: pointer;
+      display: grid;
+      grid-template-columns: repeat(1, 1fr);
+      bottom: 18px;
+      display: none;
+      width: 200px;
+      height: 200px;
+      background-color: rgb(31, 31, 31);
+      z-index: 9999;
+      a {
+        all: unset;
+        margin: auto;
+        &:hover {
+          background-color: gray;
+        }
+      }
+    }
+  }
+}
+.ttt {
+  cursor: pointer;
+  &:hover {
+    .ull {
+      display: grid;
+    }
+  }
+}
+.icon1011 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.haha1 {
+  height: 15px;
+}

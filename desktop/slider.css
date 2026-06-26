@@ -1,0 +1,387 @@
+.mySwiper1 {
+  width: 100%;
+  height: 900px;
+  > .swiper-button-next {
+    position: absolute;
+    background-color: black;
+    top: 550px;
+    left: var(--swiper-navigation-sides-offset, 40px) !important;
+
+    opacity: 0.7;
+    border-radius: 50%;
+    transition: 400ms;
+
+    &:hover {
+      background-color: rgb(194, 194, 194);
+    }
+    >svg {
+      color: white;
+      width: 7px;
+    }
+  }
+  > .swiper-button-prev {
+    position: absolute;
+    background-color: black;
+    top: 550px;
+    right: var(--swiper-navigation-sides-offset, 1210px) !important;
+    opacity: 0.7;
+    border-radius: 50%;
+    transition: 400ms;
+
+    &:hover {
+      background-color: rgb(194, 194, 194);
+    }
+    > svg {
+      color: white;
+      width: 7px;
+    }
+  }
+  .swiper-slide {
+    width: 200px;
+    height: inherit;
+    text-align: center;
+    font-size: 18px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    img {
+      width: 100%;
+      height: 800px;
+    }
+    .img1 {
+      position: absolute;
+      width: 300px;
+      height: 120px;
+      margin-right: 40px;
+    }
+    .img3 {
+      position: absolute;
+      width: 200px;
+      height: 120px;
+      margin-right: 40px;
+    }
+    .img4 {
+      position: absolute;
+      width: 150px;
+      height: 120px;
+      margin-right: 40px;
+    }
+    .ww {
+      position: absolute;
+      width: 90px;
+      height: 30px;
+      margin-right: 40px;
+      margin-top: 200px;
+    }
+    .ww1 {
+      background-color: #131313;
+      border-radius: 50px;
+      padding: 2px 0px;
+      font-family: font;
+      color: white;
+      font-weight: 600;
+      position: absolute;
+      width: 180px;
+      height: 30px;
+      margin-right: 140px;
+      margin-top: 200px;
+    }
+    .ww13 {
+      background-color: #131313;
+      border-radius: 50px;
+      padding: 2px 0px;
+      font-family: font;
+      color: white;
+      font-weight: 600;
+      position: absolute;
+      width: 200px;
+      height: 30px;
+      margin-right: 40px;
+      margin-top: 200px;
+    }
+    .ww2 {
+      font-family: font;
+      color: white;
+      font-weight: 600;
+      position: absolute;
+      width: 200px;
+      height: 30px;
+      margin-right: 40px;
+      margin-top: 300px;
+    }
+    .ww6 {
+      font-family: font;
+      color: white;
+      font-weight: 600;
+      position: absolute;
+      width: 300px;
+      height: 30px;
+      margin-right: 10px;
+      margin-top: 300px;
+    }
+    .xx {
+      cursor: pointer;
+      border-radius: 9px;
+      font-family: font;
+      font-weight: 900;
+      position: absolute;
+      width: 160px;
+      height: 45px;
+      margin-right: 40px;
+      margin-top: 420px;
+      border: unset;
+      transition: 300ms;
+      &:hover {
+        background-color: rgb(0, 0, 0);
+        color: white;
+      }
+    }
+    .img2 {
+      position: absolute;
+      width: 100px;
+      height: 120px;
+      margin-right: 40px;
+    }
+  }
+
+  .mySwiper3 {
+    width: 100%;
+    height: 200px;
+    > .swiper3 {
+      width: 100%;
+      height: 100%;
+    }
+
+    > .swiper-slide {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: absolute;
+      width: 270px !important;
+      height: 400px !important;
+    }
+
+    > .swiper-slide > img {
+      margin-left: 10px !important;
+      display: block;
+      width: 270px;
+      height: 200px;
+      object-fit: cover;
+    }
+  }
+}
+.ax {
+  position: absolute;
+  top: 700px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+  width: 90%;
+  z-index: 9;
+
+  img {
+    cursor: pointer;
+    background-color: #131313;
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+}
+.trewq {
+  width: 100%;
+  height: 400px;
+  background-color: #131313;
+}
+.btn1 {
+  cursor: pointer;
+  z-index: 99;
+  border-color: white;
+  width: 150px;
+  border-radius: 10px;
+  background-color: #131313;
+  color: white;
+  height: 45px;
+  font-weight: 900;
+  font-family: font;
+  position: absolute;
+  top: 1230px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.mySwiper2 {
+  width: 100%;
+  height: 200px;
+  > .swiper-button-next {
+    background-color: black;
+
+    opacity: 0.7;
+    border-radius: 50%;
+    transition: 400ms;
+
+    &:hover {
+      background-color: rgb(194, 194, 194);
+    }
+    svg {
+      color: white;
+      width: 7px;
+    }
+  }
+  > .swiper-button-prev {
+    background-color: black;
+    opacity: 0.6;
+    border-radius: 50%;
+    transition: 400ms;
+
+    &:hover {
+      background-color: rgb(194, 194, 194);
+    }
+    svg {
+      color: white;
+      width: 7px;
+    }
+  }
+}
+.swiper-wrapper {
+  width: inherit;
+  height: inherit;
+  .swiper-button-next {
+    background-color: red;
+  }
+  .ghiasi {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    gap: 35px;
+    img {
+      border-radius: 10px;
+      width: 300px;
+    }
+  }
+}
+.as {
+  margin: auto;
+  width: 95%;
+  height: 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  .u70 {
+    margin-right: 20px;
+    font-size: 20px;
+    font-family: font;
+    color: white;
+  }
+  .u71{
+    cursor: pointer;
+    font-family: font;
+    font-size: 16px;
+    color: orange;
+    transition: 400ms;
+    &:hover{
+      color: rgb(255, 211, 130);
+
+    }
+  }
+}
+
+.mySwiper3 {
+  width: 100%;
+  .swiper-wrapper {
+    margin: auto;
+
+    .swiper-slide {
+      display: flex;
+      justify-content: center;
+      img {
+        color: red;
+        border-radius: 5px;
+        height: 265px;
+      }
+    }
+  }
+  > .swiper-button-next {
+    background-color: black;
+    opacity: 0.7;
+    border-radius: 50%;
+    transition: 400ms;
+
+    &:hover {
+      background-color: rgb(194, 194, 194);
+    }
+    svg {
+      color: white;
+      width: 7px;
+    }
+  }
+  > .swiper-button-prev {
+    background-color: black;
+    opacity: 0.7;
+    border-radius: 50%;
+    transition: 400ms;
+
+    &:hover {
+      background-color: rgb(194, 194, 194);
+    }
+    svg {
+      color: white;
+      width: 7px;
+    }
+  }
+}
+.u77{
+     margin-right: 20px;
+    font-size: 20px;
+    font-family: font;
+    color: white;
+}
+.mySwiper4 {
+  width: 100%;
+  .swiper-wrapper {
+    margin: auto;
+
+    .swiper-slide {
+      display: flex;
+      justify-content: center;
+      width: 300px !important;
+      img {
+        border-radius: 5px;
+        height: 165px;
+      }
+    }
+  }
+  > .swiper-button-next {
+    background-color: black;
+    opacity: 0.7;
+    border-radius: 50%;
+    transition: 400ms;
+
+    &:hover {
+      background-color: rgb(194, 194, 194);
+    }
+    svg {
+      color: white;
+      width: 7px;
+    }
+  }
+  > .swiper-button-prev {
+    background-color: black;
+    opacity: 0.7;
+    border-radius: 50%;
+    transition: 400ms;
+
+    &:hover {
+      background-color: rgb(194, 194, 194);
+    }
+    svg {
+      color: white;
+      width: 7px;
+    }
+  }
+}

@@ -1,0 +1,876 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>تماشای آنلاین فیلم و سریال</title>
+    <link rel="stylesheet" href="./node_modules/swiper/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="./css/main.css" />
+  </head>
+  <body>
+    <header>
+      <div class="icon">
+        <img src="./photos/New folder/fa-filimo-dark-logo-v2.svg" alt="#" />
+      </div>
+      <div class="menu">
+        <nav>
+          <ul>
+            <li class="film">
+              فیلم
+
+              <div class="submenu">
+                <a>انیمشن</a>
+                <a>کمدی</a>
+                <a>وحشت</a>
+                <a>اکشن</a>
+                <a>هیجان انگیز</a>
+                <a>جنگی</a>
+                <a>علمی تخیلی</a>
+                <a>عاشقانه</a>
+                <a>ماجراجویی</a>
+                <a>خانوادگی</a>
+                <a>جنایی</a>
+                <a>فانتزی</a>
+                <a>معمایی</a>
+                <a>وسترن</a>
+                <a>مستند</a>
+                <a>درام</a>
+                <a>تاریخی</a>
+                <a>ورزشی</a>
+                <a>بیوگرافی</a>
+              </div>
+            </li>
+            <li>
+              سریال
+              <div class="submenu">
+                <a>بیوگرافی</a>
+                <a>وحشت</a>
+                <a>اکشن</a>
+                <a>جنایی</a>
+                <a>فانتزی</a>
+                <a>هیجان انگیز</a>
+                <a>جنگی</a>
+                <a>علمی تخیلی</a>
+                <a>عاشقانه</a>
+                <a>ماجراجویی</a>
+                <a>خانوادگی</a>
+                <a>انیمشن</a>
+                <a>کمدی</a>
+                <a>تاریخی</a>
+                <a>ورزشی</a>
+                <a>معمایی</a>
+                <a>وسترن</a>
+                <a>مستند</a>
+                <a>درام</a>
+              </div>
+            </li>
+            <li>ایرانی</li>
+            <li>خارجی</li>
+            <li>
+              مجموعه ها
+              <div class="submenu1">
+                <a>انیمشن</a>
+                <a>کمدی</a>
+                <a>وحشت</a>
+                <a>اکشن</a>
+                <a>هیجان انگیز</a>
+                <a>جنگی</a>
+                <a>علمی تخیلی</a>
+                <a>عاشقانه</a>
+                <a>ماجراجویی</a>
+                <a>خانوادگی</a>
+                <a>جنایی</a>
+              </div>
+            </li>
+            <li class="icon10">
+              <svg
+                class="haha"
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  fill="#78C248"
+                  d="m9.907 9.58 3.278-.548a.39.39 0 0 1 .403.196l1.562 2.862a.385.385 0 0 1-.066.459l-2.396 2.396a.384.384 0 0 1-.454.068l-2.858-1.505a.39.39 0 0 1-.203-.39l.414-3.21a.384.384 0 0 1 .32-.33m4.816-1.418.558-.955a.39.39 0 0 1 .358-.19l2.2.145c.13.01.248.083.31.196l1.084 1.933a.39.39 0 0 1 .006.368l-1.219 2.34a.386.386 0 0 1-.43.197l-1.035-.24a.39.39 0 0 1-.259-.206l-1.59-3.223a.39.39 0 0 1 .013-.366m-7.803-.662-2.28.984a.239.239 0 0 1-.303-.336l.216-.385c.373-.666 1.09-1.912 2.506-2.8q.423-.264.881-.458a.242.242 0 0 1 .317.32L7.136 7.281a.43.43 0 0 1-.22.216m.327 7.741 1.158-.524a.4.4 0 0 1 .322 0l2.797 1.298c.11.05.189.15.214.266l.28 1.258a.38.38 0 0 1-.17.41l-1.685 1.063a.39.39 0 0 1-.367.025l-2.273-1.04a.38.38 0 0 1-.222-.3l-.277-2.053a.385.385 0 0 1 .223-.403M4.939 9.027l2.066-.745a.39.39 0 0 1 .414.1l.776.835a.38.38 0 0 1 .1.31l-.374 3.047a.39.39 0 0 1-.183.284l-1.33.803a.39.39 0 0 1-.461-.045l-1.395-1.274a.38.38 0 0 1-.124-.322l.257-2.666a.39.39 0 0 1 .254-.326m4.297-4.173 2.571-.538a.39.39 0 0 1 .357.11l1.722 1.783c.112.117.14.29.07.436l-.36.743a.38.38 0 0 1-.287.214l-3.71.58a.39.39 0 0 1-.333-.108l-.878-.879a.39.39 0 0 1-.088-.412l.651-1.692a.39.39 0 0 1 .28-.24m4.388 12.33-.15-.803a.39.39 0 0 1 .107-.344l2.5-2.498a.39.39 0 0 1 .33-.11l1.002.151a.39.39 0 0 1 .32.3l.473 2.143a.38.38 0 0 1-.104.356l-1.544 1.544a.38.38 0 0 1-.362.103l-2.279-.538a.39.39 0 0 1-.291-.304M17.884 5.71a6.3 6.3 0 0 0-.85-.75c-1.348-.984-2.772-1.189-3.53-1.288l-.588-.077c-.178-.024-.283.192-.157.318q.885.882 1.772 1.762c.136.137.32.218.514.227l2.691.126c.17.007.265-.196.148-.318m2.35 5.478-.069-.482a.223.223 0 0 0-.415-.08l-1.222 2.168a.54.54 0 0 0-.056.38q.3 1.316.597 2.633c.045.201.314.237.416.059q.26-.448.445-.934c.59-1.562.407-2.988.302-3.745m-5.08 7.769-1.897-.482a.64.64 0 0 0-.46.056l-1.956 1.037c-.322.17-.255.658.105.727q.284.055.572.082c1.661.162 2.992-.388 3.693-.687a.388.388 0 0 0-.057-.733m-9.205-4.002-1.803-1.636c-.186-.168-.483-.018-.456.23q.048.453.16.896c.413 1.618 1.38 2.682 1.9 3.242l.235.253a.271.271 0 0 0 .468-.21l-.214-2.196a.9.9 0 0 0-.29-.578"
+                ></path>
+                <path
+                  fill="#FAFAFA"
+                  d="m10.523 1.842-1.991-.53A3.345 3.345 0 0 0 4.44 3.688l-.499 1.875a10.24 10.24 0 0 1 6.579-3.72M1.8 13.634l-.487 1.834a3.345 3.345 0 0 0 2.374 4.091l1.906.506a10.24 10.24 0 0 1-3.792-6.43m18.513-9.192-2.131-.566a10.24 10.24 0 0 1 3.918 6.86l.585-2.203a3.345 3.345 0 0 0-2.374-4.091m-6.883 17.703 2.037.541a3.345 3.345 0 0 0 4.091-2.374l.574-2.16a10.24 10.24 0 0 1-6.702 3.994"
+                ></path>
+              </svg>
+              <a href="./aparat sport/index.html">آپارات اسپرت </a>
+            </li>
+            <li class="icon10">
+              <svg
+                class="haha"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 16 16"
+              >
+                <g id="icon-horse">
+                  <path
+                    fill="grey"
+                    d="M3.413 5.266a.47.47 0 0 1 .31.51l-.927 6.462q1.052.412 2.084.662c0-2.332 1.796-3.841 3.74-3.841 1 0 1.941.387 2.65 1.092a3.7 3.7 0 0 1 1.09 2.407q1-.332 2.015-.815l-.783-5.392a.514.514 0 0 0-.508-.435H8.522a.47.47 0 0 1-.469-.476C8.108 1.843 7.027.764 5.646.152a.234.234 0 0 0-.328.228l.052.89a.64.64 0 0 1-.265.574c-.077.056.119-.022-3.104 1.124-.549.195-.775.84-.474 1.31.35.538.8.614 1.886.988"
+                  ></path>
+                  <path
+                    fill="grey"
+                    d="M0 12.42v1.537a.28.28 0 0 0 .161.253c4.719 2.21 10.95 2.21 15.678 0a.28.28 0 0 0 .161-.253v-1.529a.278.278 0 0 0-.408-.246c-5.03 2.649-9.829 2.784-15.185-.008A.278.278 0 0 0 0 12.42"
+                  ></path>
+                </g>
+              </svg>
+              کودک
+              <div class="submenu">
+                <a>انیمشن</a>
+                <a>کمدی</a>
+                <a>وحشت</a>
+                <a>اکشن</a>
+                <a>هیجان انگیز</a>
+                <a>جنگی</a>
+                <a>علمی تخیلی</a>
+                <a>عاشقانه</a>
+                <a>ماجراجویی</a>
+                <a>خانوادگی</a>
+                <a>جنایی</a>
+              </div>
+            </li>
+            <li class="icon10">
+              <svg
+                class="haha"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  id="ui-icon-search"
+                  fill="grey"
+                  d="M19.16 4.84a8 8 0 0 0-12 10.56l-4.4 4.39a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l4.42-4.39a8 8 0 0 0 10.56-12Zm-1.42 9.9a6 6 0 1 1 0-8.48 6 6 0 0 1 0 8.48"
+                ></path>
+              </svg>
+              جستجو
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <div class="sign">
+        <button class="vvv">ورود</button>
+      </div>
+    </header>
+    <!-- آغاز عملیات سایتی موبایل صادق 3 -->
+
+    <div class="pocoo">
+      <div class="poco">
+        <img src="./photos/New folder/fa-filimo-dark-logo-v2.svg" alt="" />
+      </div>
+      <div class="poco2"><img src="./photos/big slider/505.jfif" alt="" /></div>
+    </div>
+
+    <!-- اسلاید موبایل قسمت اول  -->
+    <div class="swiper mySwiper7 ccc">
+      <div class="swiper-wrapper ccc">
+        <div class="swiper-slide">
+          <img src="./photos/big slider/1.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/big slider/7.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/big slider/3.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/big slider/4.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/big slider/3.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/big slider/7l586_desktop_1_v2.webp" alt="" />
+        </div>
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+
+    <!-- اسلاید موبایل قسمت اول آخر  -->
+    <div class="gif1">
+      <h1 class="gif">ویژه ها</h1>
+      <h1 class="gif2">
+        مشاهده همه
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+          <path
+            fill="grey"
+            id="icon-arrow_back_ios"
+            d="M16 20.5a1 1 0 0 1-.68-.27l-8-7.5a1 1 0 0 1 0-1.46l8-7.5a1 1 0 1 1 1.36 1.46L9.46 12l7.22 6.77a1 1 0 0 1 .05 1.41 1 1 0 0 1-.73.32"
+          ></path>
+        </svg>
+      </h1>
+    </div>
+    <div class="swiper mySwiper8 ccc">
+      <div class="swiper-wrapper ccc">
+        <div class="swiper-slide">
+          <img class="ioio" src="./photos/slide 1.1/1.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img class="ioio" src="./photos/slide 1.1/2.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img class="ioio" src="./photos/slide 1.1/3.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img class="ioio" src="./photos/slide 1.1/4.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img class="ioio" src="./photos/slide 1.1/5.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img class="ioio" src="./photos/slide 1.1/6.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img class="ioio" src="./photos/slide 1.1/7.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img class="ioio" src="./photos/slide 1.1/8.webp" alt="" />
+        </div>
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+    <div class="gif1">
+      <h1 class="gif">بفرمایید جام</h1>
+      <h1 class="gif2">
+        مشاهده همه
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+          <path
+            fill="grey"
+            id="icon-arrow_back_ios"
+            d="M16 20.5a1 1 0 0 1-.68-.27l-8-7.5a1 1 0 0 1 0-1.46l8-7.5a1 1 0 1 1 1.36 1.46L9.46 12l7.22 6.77a1 1 0 0 1 .05 1.41 1 1 0 0 1-.73.32"
+          ></path>
+        </svg>
+      </h1>
+    </div>
+    <div class="swiper mySwiper8 ccc">
+      <div class="swiper-wrapper ccc">
+        <div class="swiper-slide">
+          <img src="./photos/big slider/3.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/big slider/31.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/big slider/32.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/big slider/33.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/big slider/34.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/big slider/35.webp" alt="" />
+        </div>
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+    <div class="gif1">
+      <h1 class="gif">تازه ها</h1>
+      <h1 class="gif2">
+        مشاهده همه
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+          <path
+            fill="grey"
+            id="icon-arrow_back_ios"
+            d="M16 20.5a1 1 0 0 1-.68-.27l-8-7.5a1 1 0 0 1 0-1.46l8-7.5a1 1 0 1 1 1.36 1.46L9.46 12l7.22 6.77a1 1 0 0 1 .05 1.41 1 1 0 0 1-.73.32"
+          ></path>
+        </svg>
+      </h1>
+    </div>
+
+    <div class="swiper mySwiper9 ccc">
+      <div class="swiper-wrapper ccc">
+        <div class="swiper-slide">
+          <img src="./photos/slider 3/1.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 3/2.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 3/3.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 3/4.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 3/5.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 3/6.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 3/7.webp" alt="" />
+        </div>
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+    <div class="gif1">
+      <h1 class="gif">سریال ایرانی</h1>
+      <h1 class="gif2">
+        مشاهده همه
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+          <path
+            fill="grey"
+            id="icon-arrow_back_ios"
+            d="M16 20.5a1 1 0 0 1-.68-.27l-8-7.5a1 1 0 0 1 0-1.46l8-7.5a1 1 0 1 1 1.36 1.46L9.46 12l7.22 6.77a1 1 0 0 1 .05 1.41 1 1 0 0 1-.73.32"
+          ></path>
+        </svg>
+      </h1>
+    </div>
+
+    <div class="swiper mySwiper9 ccc">
+      <div class="swiper-wrapper ccc">
+        <div class="swiper-slide">
+          <img src="./photos/irani/1.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/irani/2.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/irani/3.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/irani/4.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/irani/5.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/irani/6.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/irani/7.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/irani/8.webp" alt="" />
+        </div>
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+    <div class="paeen">
+      <img src="./photos/mobile/1.png" alt="" />
+      <img src="./photos/mobile/2.png" alt="" />
+      <img src="./photos/mobile/3.png" alt="" />
+      <img src="./photos/mobile/4.png" alt="" />
+      <img src="./photos/mobile/5.png" alt="" />
+    </div>
+    <!-- پایان عملیات سایتی موبایل صادق 3 -->
+
+    <!-- اسلاید اول -->
+    <div class="swiper mySwiper1">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <img src="./photos/big slider/1.webp" alt="#" />
+          <img class="img1" src="./photos/big slider/1.1.webp" alt="#" />
+
+          <img
+            class="ww"
+            src="./photos/New folder/fa-filimo-dark-logo-v2.svg"
+            alt=""
+          />
+          <div class="ww1">دوشنبه ها،ساعت 8 صبح</div>
+          <div class="ww2">عشق میتونه مرده رو زنده کنه</div>
+          <button class="xx">تماشای رایگان</button>
+        </div>
+
+        <div class="swiper-slide">
+          <img src="./photos/big slider/2.webp" alt="#" />
+          <img class="img2" src="./photos/big slider/2.1.webp" alt="#" />
+
+          <img
+            class="ww"
+            src="./photos/New folder/fa-filimo-dark-logo-v2.svg"
+            alt=""
+          />
+          <button class="xx">تماشای رایگان</button>
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/big slider/3.webp" alt="#" />
+          <img class="img3" src="./photos/big slider/3.1.webp" alt="#" />
+
+          <img
+            class="ww"
+            src="./photos/New folder/fa-filimo-dark-logo-v2.svg"
+            alt=""
+          />
+          <div class="ww6">حواشی و سوژه های جذاب جام جهانی</div>
+          <button class="xx">تماشای رایگان</button>
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/big slider/4.webp" alt="#" />
+          <img class="img4" src="./photos/big slider/4.1.webp" alt="#" />
+
+          <div class="ww13">چهارشنبه ها،ساعت 8 صبح</div>
+          <div class="ww2">یه نفر حواسش بهت هست!</div>
+          <button class="xx">تماشای رایگان</button>
+        </div>
+      </div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+    </div>
+    <!-- اسلاید اول پایان -->
+
+    <!-- عکس های پایین اسلاید شروع-->
+    <div class="ax">
+      <img src="./photos/big slider/1.webp" alt="#" />
+      <img src="./photos/big slider/2.webp" alt="#" />
+      <img src="./photos/big slider/3.webp" alt="#" />
+      <img src="./photos/big slider/4.1.webp" alt="#" />
+      <img src="./photos/big slider/4.webp" alt="#" />
+      <img src="./photos/big slider/3.webp" alt="#" />
+      <img src="./photos/big slider/2.1.webp" alt="#" />
+      <img src="./photos/big slider/1.webp" alt="#" />
+      <img src="./photos/big slider/3.1.webp" alt="#" />
+      <img src="./photos/big slider/1.webp" alt="#" />
+      <img src="./photos/big slider/4.webp" alt="#" />
+      <img src="./photos/big slider/1.webp" alt="#" />
+      <img src="./photos/big slider/3.webp" alt="#" />
+      <img src="./photos/big slider/2.webp" alt="#" />
+      <img src="./photos/big slider/1.1.webp" alt="#" />
+    </div>
+    <!-- عکس های پایین اسلاید پایان -->
+    <div class="trewq"></div>
+    <button class="btn1">مشاهده بیشتر</button>
+    <h1 class="u77">بفرمایید جام</h1>
+    <!-- شروع اسلاید دوم -->
+    <div class="swiper mySwiper2">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <div class="ghiasi">
+            <img src="./photos/big slider/31.webp" alt="" />
+            <img src="./photos/big slider/32.webp" alt="" />
+            <img src="./photos/big slider/34.webp" alt="" />
+            <img src="./photos/big slider/33.webp" alt="" />
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="ghiasi">
+            <img src="./photos/big slider/34.webp" alt="" />
+            <img src="./photos/big slider/31.webp" alt="" />
+            <img src="./photos/big slider/35.webp" alt="" />
+            <img src="./photos/big slider/32.webp" alt="" />
+          </div>
+        </div>
+      </div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+    </div>
+
+    <!-- اسلاید سوم -->
+    <div class="as">
+      <h1 class="u70">تازه ها</h1>
+      <h1 class="u71">مشاهده همه</h1>
+    </div>
+    <div class="swiper mySwiper3">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <img src="./photos/slider 3/1.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 3/2.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 3/3.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 3/4.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 3/5.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 3/6.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 3/7.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 3/1.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 3/2.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 3/3.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 3/4.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 3/5.webp" alt="" />
+        </div>
+      </div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+    </div>
+    <!-- پایان اسلاید سوم -->
+
+    <!-- اسلاید چهارم -->
+    <div class="as">
+      <h1 class="u70">داغ ترین ها</h1>
+      <h1 class="u71">مشاهده همه</h1>
+    </div>
+
+    <div class="swiper mySwiper3">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <img src="./photos/slider 4/1.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 4/2.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 4/3.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 4/4.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 4/5.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 4/6.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 4/7.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 4/8.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 4/9.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 4/6.webp" alt="" />
+        </div>
+      </div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+    </div>
+    <!-- پایان اسلاید چهارم -->
+
+    <!-- اسلاید پنجم -->
+    <div class="as">
+      <h1 class="u70">سریال های اختصاصی فیلیمو</h1>
+      <h1 class="u71">مشاهده همه</h1>
+    </div>
+    <div class="swiper mySwiper4">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <img src="./photos/slide 1.1/1.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slide 1.1/6.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slide 1.1/4.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slide 1.1/1.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slide 1.1/6.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slide 1.1/6.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slide 1.1/7.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slide 1.1/2.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slide 1.1/3.webp" alt="" />
+        </div>
+        <div class="swiper-slide"></div>
+      </div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+    </div>
+    <!-- پایان اسلاید پنجم -->
+    <div class="as">
+      <h1 class="u70">اکران آنلاین فیلیمو</h1>
+      <h1 class="u71">مشاهده همه</h1>
+    </div>
+    <!-- اسلاید ششم -->
+    <div class="swiper mySwiper3">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <img src="./photos/slider 3/1.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 3/2.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 3/3.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 3/4.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 3/5.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 3/6.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 3/7.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 3/1.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 3/2.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 3/3.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 3/4.webp" alt="" />
+        </div>
+        <div class="swiper-slide">
+          <img src="./photos/slider 3/5.webp" alt="" />
+        </div>
+      </div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+    </div>
+    <!-- پایان اسلاید ششم -->
+    <footer>
+      <div class="foot">
+        <nav>
+          <ul>
+            <li class="icon1011">
+              <svg
+                class="haha1"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  id="ui-icon-tv"
+                  fill="grey"
+                  d="M15 20.5H9a1 1 0 0 0 0 2h6a1 1 0 0 0 0-2m4.5-17h-15a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h15a3 3 0 0 0 3-3v-10a3 3 0 0 0-3-3m1 13a1 1 0 0 1-1 1h-15a1 1 0 0 1-1-1v-10a1 1 0 0 1 1-1h15a1 1 0 0 1 1 1Z"
+                ></path>
+              </svg>
+              تماشا با تلویزیون
+            </li>
+            <li>اپلیکشن ها</li>
+            <li>تماس و پشتیبانی</li>
+            <li>فروشگاه</li>
+            <li class="ttt">
+              سایر لینک ها
+              <div class="ull">
+                <a href="">قوانین</a>
+                <a href="">به ما بپیوندید</a>
+                <a href="">تبلیغات در فیلیمو</a>
+                <a href="">لوگو</a>
+                <a href="">دانلود فیلم و سریال</a>
+              </div>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <div class="foot1">
+        <nav>
+          <ul>
+            <li>شبکه های اجتماعی</li>
+          </ul>
+        </nav>
+      </div>
+    </footer>
+
+    <!-- شروع script -->
+    <script src="./node_modules/swiper/swiper-bundle.min.js"></script>
+    <script>
+      var swiper = new Swiper(".mySwiper1", {
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+      });
+    </script>
+    <script>
+      var swiper = new Swiper(".mySwiper2", {
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+      });
+    </script>
+    <!-- slider js 2 -->
+    <script>
+      var swiper = new Swiper(".mySwiper2", {
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+      });
+    </script>
+    <script
+      defer
+      src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447"
+      integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ=="
+      data-cf-beacon='{"version":"2024.11.0","token":"ec9a6c21600d4161aa74e6a2c77efad2","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}'
+      crossorigin="anonymous"
+    ></script>
+    <!-- slider 2 js end -->
+    <!-- slider 3  -->
+    <script>
+      var swiper = new Swiper(".mySwiper3", {
+        slidesPerView: 5,
+        centeredSlides: false,
+
+        pagination: {
+          el: ".swiper-pagination",
+          type: "fraction",
+        },
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+      });
+    </script>
+    <script
+      defer
+      src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447"
+      integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ=="
+      data-cf-beacon='{"version":"2024.11.0","token":"ec9a6c21600d4161aa74e6a2c77efad2","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}'
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- slider 3 end -->
+    <!-- slider 4 -->
+    <script>
+      var swiper = new Swiper(".mySwiper4", {
+        slidesPerView: 5,
+        centeredSlides: false,
+
+        pagination: {
+          el: ".swiper-pagination",
+          type: "fraction",
+        },
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+      });
+    </script>
+    <script
+      defer
+      src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447"
+      integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ=="
+      data-cf-beacon='{"version":"2024.11.0","token":"ec9a6c21600d4161aa74e6a2c77efad2","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}'
+      crossorigin="anonymous"
+    ></script>
+    <!-- slider 4 end -->
+    <script
+      defer
+      src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447"
+      integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ=="
+      data-cf-beacon='{"version":"2024.11.0","token":"ec9a6c21600d4161aa74e6a2c77efad2","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}'
+      crossorigin="anonymous"
+    ></script>
+    <script
+      defer
+      src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447"
+      integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ=="
+      data-cf-beacon='{"version":"2024.11.0","token":"ec9a6c21600d4161aa74e6a2c77efad2","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}'
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- script mobile -->
+
+    <script>
+      var swiper = new Swiper(".mySwiper7", {
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+      });
+    </script>
+    <script
+      defer
+      src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447"
+      integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ=="
+      data-cf-beacon='{"version":"2024.11.0","token":"ec9a6c21600d4161aa74e6a2c77efad2","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}'
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- script mobile -->
+    <script>
+      var swiper = new Swiper(".mySwiper8", {
+        slidesPerView: 1,
+        spaceBetween: 10,
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+        breakpoints: {
+          "@0.00": {
+            slidesPerView: 1,
+            spaceBetween: 10,
+          },
+          "@0.75": {
+            slidesPerView: 2,
+            spaceBetween: 20,
+          },
+          "@1.00": {
+            slidesPerView: 3,
+            spaceBetween: 40,
+          },
+          "@1.50": {
+            slidesPerView: 4,
+            spaceBetween: 50,
+          },
+        },
+      });
+    </script>
+    <script
+      defer
+      src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447"
+      integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ=="
+      data-cf-beacon='{"version":"2024.11.0","token":"ec9a6c21600d4161aa74e6a2c77efad2","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}'
+      crossorigin="anonymous"
+    ></script>
+    <script>
+      var swiper = new Swiper(".mySwiper9", {
+        slidesPerView: 1,
+        spaceBetween: 10,
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+        breakpoints: {
+          "@0.00": {
+            slidesPerView: 1,
+            spaceBetween: 10,
+          },
+          "@0.75": {
+            slidesPerView: 2,
+            spaceBetween: 20,
+          },
+          "@1.00": {
+            slidesPerView: 3,
+            spaceBetween: 40,
+          },
+          "@1.50": {
+            slidesPerView: 4,
+            spaceBetween: 50,
+          },
+        },
+      });
+    </script>
+    <script
+      defer
+      src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447"
+      integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ=="
+      data-cf-beacon='{"version":"2024.11.0","token":"ec9a6c21600d4161aa74e6a2c77efad2","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}'
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- پایان کد -->
+  </body>
+</html>

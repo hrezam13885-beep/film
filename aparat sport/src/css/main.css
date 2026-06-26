@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+
+@font-face {
+    font-family: font;
+    src: url(../../font/OpenSansSemiBold.ttf);
+    src: url(../../font/YekanBakhFaNum-Heavy.woff2);
+    src: url(../../font/YekanBakhFaNum-Regular.woff2);
+    src: url(../../font/YekanBakhFaNum-SemiBold.woff2);
+}
+.font{
+    font-family: font;
+}

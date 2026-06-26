@@ -1,0 +1,5 @@
+@import "./setting.css" only screen and (min-width: 0px) and (max-width:1000px);
+@import "./slider.css" only screen and (min-width: 0px) and (max-width:1000px);
+@import "./menu.css" only screen and (min-width: 0px) and (max-width:1000px);
+@import "./footer.css" only screen and (min-width: 0px) and (max-width:1000px);
+@import "./mobile.css" only screen and (min-width: 0px) and (max-width:1000px);
